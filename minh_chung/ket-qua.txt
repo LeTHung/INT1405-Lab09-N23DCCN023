@@ -1,0 +1,7 @@
+[KDC] Alice -> KDC -> Alice: nonce matched, session key received, ticket for Bob
+[CLIENT] KDC nonce verified; Bob challenge answered; authenticated
+[RPC] Alice -> Bob | AES-CBC | IV bytes: 16 | ciphertext (base64): e2muDPRBMCR0lFFezNVKV8ocpXaeIN02L9QFQxcqxplieLMX30uyHVp+GRA9pbn0R747NCbAmB/d0bxeIoMvsSBjxcuVaRbxa7CTyGBvQBQ/NMxnmPVBRMRspt0EESNX7sHdYsgMR1HbVCm2Vgi06Q== | HMAC-SHA256 (base64): 0ZcNxC+TASryTpklcNmWefjO6+Crynu8rVk9CyIqoKI=
+[SERVER] AES-CBC + HMAC verified; Balance=500
+[CHECK] RPC replay rejected
+[CHECK] HMAC rejected before decryption
+[RESULT] {'write': True, 'replay': True, 'tamper': True}
